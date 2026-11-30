@@ -70,6 +70,7 @@ sphinx:
     - sphinx_apa_references
     - sphinx_metadata_figure
     - sphinx_nb_execution_patterns
+    - teachbooks_katex
 
   local_extensions:
     html_linkcheck: _ext/
