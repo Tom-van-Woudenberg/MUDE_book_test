@@ -5,6 +5,6 @@ plotly
 matplotlib
 
 git+https://github.com/TeachBooks/TeachBooks-Favourites #BUMPBUMP
-git+https://github.com/TeachBooks/TeachBooks-KaTeX #BUMP
+git+https://github.com/TeachBooks/TeachBooks-KaTeX@Fixing-text-stuff #BUMP
 
 sphinx-apa-references
